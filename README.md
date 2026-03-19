@@ -1,4 +1,8 @@
 # Softintermob-Realises
+
+Letter of recommendation [Nikita Ivanov.pdf](https://github.com/user-attachments/files/26113090/Nikita.Ivanov.pdf)
+
+
 Games and applications that I developed while working at Softintermob
 1. [Addons for Minecraft](https://apps.apple.com/us/app/addons-for-minecraft/id1170340094)
    
